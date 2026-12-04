@@ -647,4 +647,4 @@ The window is chosen with the portal's "Reporting window" selector (and `?window
   check is in the browser, the files are public): nothing confidential in demo/.
 - Preview with `python scripts/serve_demo.py` (adds HTTP Range; plain `http.server` cannot seek in the video, so chapter jumps fail there).
 - Published by `.github/workflows/demo-pages.yml` (demo/ only) once Pages is set to "GitHub Actions"; URL
-  https://mtaha2588.github.io/Universal-Avalanche-Portal-Endgame/ (README button). Not deployed until the owner says so.
+  https://mtahaemenent.github.io/Universal-Avalanche-Portal-Endgame/ (README button). Not deployed until the owner says so.

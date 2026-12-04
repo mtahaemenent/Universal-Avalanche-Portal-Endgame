@@ -8,7 +8,7 @@
 
 *“Reading glaciers before they move.”*
 
-<a href="https://mtaha2588.github.io/Universal-Avalanche-Portal-Endgame/"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20PROJECT%20DEMO-0ea5e9?style=for-the-badge&labelColor=0b1220" alt="Watch project demo" height="46"></a>
+<a href="https://mtahaemenent.github.io/Universal-Avalanche-Portal-Endgame/"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20PROJECT%20DEMO-0ea5e9?style=for-the-badge&labelColor=0b1220" alt="Watch project demo" height="46"></a>
 &nbsp;
 <a href="#run-locally"><img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="View source code" height="46"></a>
 
@@ -118,7 +118,7 @@ belongs in `demo/`.
 
 ## Deployment
 
-- **Demo:** [GitHub Pages](https://mtaha2588.github.io/Universal-Avalanche-Portal-Endgame/) (free), served from the `gh-pages` branch, which holds `demo/` and nothing else. Update it with `python scripts/publish_demo.py`. (`deploy/github-pages-workflow.yml` does the same through Actions if your token has the `workflow` scope.)
+- **Demo:** [GitHub Pages](https://mtahaemenent.github.io/Universal-Avalanche-Portal-Endgame/) (free), served from the `gh-pages` branch, which holds `demo/` and nothing else. Update it with `python scripts/publish_demo.py`. (`deploy/github-pages-workflow.yml` does the same through Actions if your token has the `workflow` scope.)
 - **Full portal:** Docker image (`Dockerfile`) on Railway (`deploy/RAILWAY.md`) or an Oracle Cloud Always Free VM with
   nginx and HTTPS (`deploy/DEPLOY.md`). Secrets (`MAPBOX_TOKEN`, `SECRET_KEY`, `OPENMETEO_APIKEY`) live in the host's
   environment, never in the repository.
