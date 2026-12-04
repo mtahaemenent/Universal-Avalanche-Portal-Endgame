@@ -137,14 +137,14 @@
   }
   const pins = $$(".pin input");
   pins.forEach((inp, i) => {
-    inp.addEventListener("input", () => { inp.value = inp.value.replace(/\D/g, "").slice(-1); if (inp.value && i < 3) pins[i + 1].focus(); if (pins.every(x => x.value)) $("#gate-form").requestSubmit(); });
+    inp.addEventListener("input", () => { inp.value = inp.value.replace(/[^A-Za-z0-9]/g, "").slice(-1).toLowerCase(); if (inp.value && i < 3) pins[i + 1].focus(); if (pins.every(x => x.value)) $("#gate-form").requestSubmit(); });
     inp.addEventListener("keydown", e => { if (e.key === "Backspace" && !inp.value && i > 0) pins[i - 1].focus(); });
-    inp.addEventListener("paste", e => { const d = (e.clipboardData.getData("text") || "").replace(/\D/g, "").slice(0, 4); if (d.length === 4) { e.preventDefault(); d.split("").forEach((x, k) => pins[k].value = x); $("#gate-form").requestSubmit(); } });
+    inp.addEventListener("paste", e => { const d = (e.clipboardData.getData("text") || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 4).toLowerCase(); if (d.length === 4) { e.preventDefault(); d.split("").forEach((x, k) => pins[k].value = x); $("#gate-form").requestSubmit(); } });
   });
   $("#gate-form").addEventListener("submit", async e => {
     e.preventDefault();
     const code = pins.map(x => x.value).join("");
-    if (!/^\d{4}$/.test(code)) return;
+    if (!/^[a-z0-9]{4}$/.test(code)) return;
     if ((await sha256(SALT + code)) === CFG.codeHash) unlock();   // asked for every visit: nothing is remembered
     else { const g = $("#gate"); $("#gate-msg").textContent = "That code is not right. Please try again."; g.classList.remove("bad"); void g.offsetWidth; g.classList.add("bad"); pins.forEach(x => x.value = ""); pins[0].focus(); }
   });
