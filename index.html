@@ -27,13 +27,13 @@
       <div class="brand"><img src="assets/ngt-logo.jpg" alt="NGT"><img src="assets/ndma-logo.png" alt="NDMA"></div>
       <p class="kick">Project demo</p>
       <h1 id="gate-t">Avalanche Prediction Portal</h1>
-      <p class="sub">Enter the four-digit access code</p>
+      <p class="sub">Enter the four-character access code</p>
       <form id="gate-form" autocomplete="off">
         <div class="pin" role="group" aria-label="Access code">
-          <input type="password" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="Digit 1" required>
-          <input type="password" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="Digit 2" required>
-          <input type="password" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="Digit 3" required>
-          <input type="password" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="Digit 4" required>
+          <input type="password" inputmode="text" pattern="[A-Za-z0-9]" maxlength="1" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Character 1" required>
+          <input type="password" inputmode="text" pattern="[A-Za-z0-9]" maxlength="1" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Character 2" required>
+          <input type="password" inputmode="text" pattern="[A-Za-z0-9]" maxlength="1" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Character 3" required>
+          <input type="password" inputmode="text" pattern="[A-Za-z0-9]" maxlength="1" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Character 4" required>
         </div>
         <p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
         <button type="submit" class="btn primary" id="gate-go">Open demo</button>
